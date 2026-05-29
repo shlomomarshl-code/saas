@@ -1,0 +1,91 @@
+import i18n from 'i18next';
+import { initReactI18next } from 'react-i18next';
+
+const resources = {
+  he: {
+    translation: {
+      welcome: 'ברוכים הבאים לתוכנית הקלישטניקס',
+      register: 'הרשמה',
+      login: 'התחברות',
+      email: 'אימייל',
+      password: 'סיסמה',
+      name: 'שם',
+      language: 'שפה',
+      hebrew: 'עברית',
+      english: 'אנגלית',
+      submit: 'שלח',
+      logout: 'התנתק',
+      myProgram: 'התוכנית שלי',
+      payment: 'תשלום',
+      price: 'מחיר: 99 שקל',
+      subscribe: 'הירשם לחודש',
+      payWithPayPal: 'שלם דרך PayPal',
+      week: 'שבוע',
+      day: 'יום',
+      exercises: 'תרגילים',
+      logWorkout: 'רשום בדיקה',
+      progress: 'התקדמות',
+      completedWorkouts: 'בדיקות שהושלמו',
+      restDay: 'יום חופש',
+      subscription: 'מנוי',
+      active: 'פעיל',
+      inactive: 'לא פעיל',
+      expired: 'פג תוקף',
+      userProfile: 'פרופיל משתמש',
+      subscriptionStatus: 'מצב המנוי',
+      startDate: 'תאריך התחלה',
+      endDate: 'תאריך סיום',
+      back: 'חזור',
+      logout: 'התנתק'
+    }
+  },
+  en: {
+    translation: {
+      welcome: 'Welcome to Calisthenics Program',
+      register: 'Register',
+      login: 'Login',
+      email: 'Email',
+      password: 'Password',
+      name: 'Name',
+      language: 'Language',
+      hebrew: 'Hebrew',
+      english: 'English',
+      submit: 'Submit',
+      logout: 'Logout',
+      myProgram: 'My Program',
+      payment: 'Payment',
+      price: 'Price: $30',
+      subscribe: 'Subscribe for a Month',
+      payWithPayPal: 'Pay with PayPal',
+      week: 'Week',
+      day: 'Day',
+      exercises: 'Exercises',
+      logWorkout: 'Log Workout',
+      progress: 'Progress',
+      completedWorkouts: 'Completed Workouts',
+      restDay: 'Rest Day',
+      subscription: 'Subscription',
+      active: 'Active',
+      inactive: 'Inactive',
+      expired: 'Expired',
+      userProfile: 'User Profile',
+      subscriptionStatus: 'Subscription Status',
+      startDate: 'Start Date',
+      endDate: 'End Date',
+      back: 'Back',
+      logout: 'Logout'
+    }
+  }
+};
+
+i18n
+  .use(initReactI18next)
+  .init({
+    resources,
+    lng: localStorage.getItem('language') || 'he',
+    interpolation: {
+      escapeValue: false
+    }
+  });
+
+export default i18n;
