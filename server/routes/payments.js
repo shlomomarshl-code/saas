@@ -7,6 +7,7 @@ const axios = require('axios');
 const PAYPAL_API = process.env.PAYPAL_API || 'https://api-sandbox.paypal.com';
 const PAYPAL_CLIENT_ID = process.env.PAYPAL_CLIENT_ID;
 const PAYPAL_SECRET = process.env.PAYPAL_SECRET;
+const PHONE_NUMBER = process.env.PHONE_NUMBER || '0505163049';
 
 router.post('/create-order', async (req, res) => {
   try {
@@ -31,7 +32,7 @@ router.post('/create-order', async (req, res) => {
               currency_code: 'ILS',
               value: amount.toString()
             },
-            description: 'Calisthenics Monthly Program'
+            description: 'Calisthenics Monthly Program + Nutrition Plan'
           }
         ],
         return_url: process.env.RETURN_URL || 'http://localhost:3000/success',
@@ -48,7 +49,7 @@ router.post('/create-order', async (req, res) => {
     payment.paypalOrderId = response.data.id;
     await payment.save();
     
-    res.json({ orderId: response.data.id, paymentId: payment._id });
+    res.json({ orderId: response.data.id, paymentId: payment._id, phoneNumber: PHONE_NUMBER });
   } catch (err) {
     res.status(500).json({ error: err.message });
   }
@@ -93,4 +94,8 @@ router.post('/capture-order', async (req, res) => {
   }
 });
 
-module.exports = router;
+router.get('/phone', (req, res) => {
+  res.json({ phoneNumber: PHONE_NUMBER });
+});
+
+module.module.exports = router;

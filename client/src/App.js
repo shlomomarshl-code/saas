@@ -6,6 +6,7 @@ import Register from './pages/Register';
 import Login from './pages/Login';
 import Program from './pages/Program';
 import Payment from './pages/Payment';
+import Nutrition from './pages/Nutrition';
 import Profile from './pages/Profile';
 import Navigation from './components/Navigation';
 
@@ -77,6 +78,10 @@ function App() {
           <Route 
             path="/program" 
             element={isAuthenticated ? <Program userId={userId} /> : <Navigate to="/login" />} 
+          />
+          <Route 
+            path="/nutrition" 
+            element={isAuthenticated ? <Nutrition userId={userId} /> : <Navigate to="/login" />} 
           />
           <Route 
             path="/payment" 

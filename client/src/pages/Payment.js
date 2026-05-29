@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { useTranslation } from 'react-i18next';
 import { useNavigate } from 'react-router-dom';
 import axios from 'axios';
@@ -9,6 +9,20 @@ const Payment = ({ userId }) => {
   const navigate = useNavigate();
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState('');
+  const [phoneNumber, setPhoneNumber] = useState('');
+
+  useEffect(() => {
+    fetchPhoneNumber();
+  }, []);
+
+  const fetchPhoneNumber = async () => {
+    try {
+      const response = await axios.get('http://localhost:5000/api/payments/phone');
+      setPhoneNumber(response.data.phoneNumber);
+    } catch (err) {
+      console.log('Error fetching phone number');
+    }
+  };
 
   const handlePayment = async () => {
     setLoading(true);
@@ -42,7 +56,8 @@ const Payment = ({ userId }) => {
             <li>תוכנית אימונים לחודש אחד</li>
             <li>2 שבועות של תרגילי קלישטניקס</li>
             <li>עקיבה אחרי התקדמות</li>
-            <li>7 ימי אימון + ימי חופש</li>
+            <li>7 ימי אימון + ימי חופשי</li>
+            <li>✨ תוכנית תזונה יומית</li>
           </ul>
         </div>
 
@@ -54,6 +69,14 @@ const Payment = ({ userId }) => {
         >
           {loading ? 'Processing...' : t('payWithPayPal')}
         </button>
+
+        <div className="alert alert-info" style={{ marginTop: '20px', textAlign: 'center' }}>
+          <h4>💬 {t('paymentInfo')}</h4>
+          <p>
+            <strong>📞 {phoneNumber}</strong>
+          </p>
+          <small>שלח SMS או התקשר לתשלום מהיר</small>
+        </div>
 
         <button 
           className="button button-secondary" 

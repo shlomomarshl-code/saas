@@ -15,6 +15,10 @@ const userSchema = new mongoose.Schema({
     type: String,
     required: true
   },
+  phone: {
+    type: String,
+    default: ''
+  },
   language: {
     type: String,
     enum: ['he', 'en'],

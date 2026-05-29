@@ -20,6 +20,7 @@ mongoose.connect(process.env.MONGODB_URI || 'mongodb://localhost:27017/calisthen
 app.use('/api/auth', require('./routes/auth'));
 app.use('/api/payments', require('./routes/payments'));
 app.use('/api/program', require('./routes/program'));
+app.use('/api/nutrition', require('./routes/nutrition'));
 app.use('/api/users', require('./routes/users'));
 
 const PORT = process.env.PORT || 5000;

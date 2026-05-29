@@ -21,6 +21,7 @@ const Navigation = ({ onLogout, onLanguageChange, currentLanguage }) => {
         
         <ul className="nav-menu">
           <li><Link to="/program" className="nav-link">{t('myProgram')}</Link></li>
+          <li><Link to="/nutrition" className="nav-link">🥗 {t('nutritionPlan')}</Link></li>
           <li><Link to="/profile" className="nav-link">{t('userProfile')}</Link></li>
         </ul>
 

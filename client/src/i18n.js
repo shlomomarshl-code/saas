@@ -26,7 +26,7 @@ const resources = {
       logWorkout: 'רשום בדיקה',
       progress: 'התקדמות',
       completedWorkouts: 'בדיקות שהושלמו',
-      restDay: 'יום חופש',
+      restDay: 'יום חופשי',
       subscription: 'מנוי',
       active: 'פעיל',
       inactive: 'לא פעיל',
@@ -36,7 +36,20 @@ const resources = {
       startDate: 'תאריך התחלה',
       endDate: 'תאריך סיום',
       back: 'חזור',
-      logout: 'התנתק'
+      nutritionPlan: 'תוכנית תזונה',
+      selectDay: 'בחר יום',
+      meals: 'ארוחות',
+      dailyTargets: 'יעדים יומיים',
+      waterIntake: 'כמות מים',
+      recommendedWater: 'מים מומלצים',
+      currentWaterIntake: 'כמות מים נוכחית',
+      notes: 'הערות',
+      notesPlaceholder: 'כתוב הערות על התזונה שלך היום...',
+      saveNutritionLog: 'שמור יומן תזונה',
+      nutritionSaved: 'יומן התזונה נשמר בהצלחה!',
+      phone: 'טלפון',
+      contactUs: 'צור קשר',
+      paymentInfo: 'תשלום ניתן גם בטלפון'
     }
   },
   en: {
@@ -73,7 +86,20 @@ const resources = {
       startDate: 'Start Date',
       endDate: 'End Date',
       back: 'Back',
-      logout: 'Logout'
+      nutritionPlan: 'Nutrition Plan',
+      selectDay: 'Select Day',
+      meals: 'Meals',
+      dailyTargets: 'Daily Targets',
+      waterIntake: 'Water Intake',
+      recommendedWater: 'Recommended Water',
+      currentWaterIntake: 'Current Water Intake',
+      notes: 'Notes',
+      notesPlaceholder: 'Write notes about your nutrition today...',
+      saveNutritionLog: 'Save Nutrition Log',
+      nutritionSaved: 'Nutrition log saved successfully!',
+      phone: 'Phone',
+      contactUs: 'Contact Us',
+      paymentInfo: 'Payment also available by phone'
     }
   }
 };
