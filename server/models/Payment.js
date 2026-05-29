@@ -8,7 +8,8 @@ const paymentSchema = new mongoose.Schema({
   },
   amount: {
     type: Number,
-    required: true
+    required: true,
+    default: 65 // ILS
   },
   currency: {
     type: String,
@@ -21,6 +22,17 @@ const paymentSchema = new mongoose.Schema({
   },
   paypalOrderId: String,
   paypalTransactionId: String,
+  refundPolicy: {
+    type: String,
+    default: 'NO_REFUNDS',
+    enum: ['NO_REFUNDS', 'REFUND_DENIED', 'NON_REFUNDABLE']
+  },
+  subscriptionType: {
+    type: String,
+    enum: ['monthly', 'recurring'],
+    default: 'recurring'
+  },
+  nextBillingDate: Date,
   createdAt: {
     type: Date,
     default: Date.now

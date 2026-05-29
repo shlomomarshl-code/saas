@@ -17,7 +17,7 @@ const resources = {
       logout: 'התנתק',
       myProgram: 'התוכנית שלי',
       payment: 'תשלום',
-      price: 'מחיר: 99 שקל',
+      price: 'מחיר: 65 שקל',
       subscribe: 'הירשם לחודש',
       payWithPayPal: 'שלם דרך PayPal',
       week: 'שבוע',
@@ -49,7 +49,20 @@ const resources = {
       nutritionSaved: 'יומן התזונה נשמר בהצלחה!',
       phone: 'טלפון',
       contactUs: 'צור קשר',
-      paymentInfo: 'תשלום ניתן גם בטלפון'
+      paymentInfo: 'תשלום ניתן גם בטלפון',
+      month: 'חודש',
+      includes: 'כולל',
+      billingInfo: 'מידע התחייבות',
+      recurringBilling: 'חידוש אוטומטי',
+      noRefunds: 'ללא החזר כספי',
+      cancellationPolicy: 'מדיניות ביטול',
+      iAgree: 'אני מסכים ל',
+      noRefundPolicy: 'מדיניית אי-החזר כספי',
+      thisSubscriptionIsNonRefundable: 'מנוי זה אינו ניתן להחזר',
+      alternativePayment: 'אפשרות תשלום חלופית',
+      sendSmsOrWhatsapp: 'שלח SMS או WhatsApp',
+      agreeToTerms: 'עליך להסכים לתנאים',
+      Loading: 'טוען...'
     }
   },
   en: {
@@ -67,7 +80,7 @@ const resources = {
       logout: 'Logout',
       myProgram: 'My Program',
       payment: 'Payment',
-      price: 'Price: $30',
+      price: 'Price: 65 ILS',
       subscribe: 'Subscribe for a Month',
       payWithPayPal: 'Pay with PayPal',
       week: 'Week',
@@ -99,7 +112,20 @@ const resources = {
       nutritionSaved: 'Nutrition log saved successfully!',
       phone: 'Phone',
       contactUs: 'Contact Us',
-      paymentInfo: 'Payment also available by phone'
+      paymentInfo: 'Payment also available by phone',
+      month: 'Month',
+      includes: 'Includes',
+      billingInfo: 'Billing Information',
+      recurringBilling: 'Automatic Renewal',
+      noRefunds: 'No Refunds',
+      cancellationPolicy: 'Cancellation Policy',
+      iAgree: 'I agree to',
+      noRefundPolicy: 'No Refund Policy',
+      thisSubscriptionIsNonRefundable: 'This subscription is non-refundable.',
+      alternativePayment: 'Alternative Payment',
+      sendSmsOrWhatsapp: 'Send SMS or WhatsApp',
+      agreeToTerms: 'You must agree to the terms',
+      Loading: 'Loading...'
     }
   }
 };
